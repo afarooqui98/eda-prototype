@@ -1,0 +1,34 @@
+{
+  "kind": "InitiatorSocket",
+  "properties": [
+    {
+      "name": "name",
+      "type": "string",
+      "uservisible": true,
+      "usersettable": true,
+      "default": ""
+    },
+    {
+      "name": "protocol",
+      "type": "protocol",
+      "uservisible": true,
+      "usersettable": true,
+      "default": "AXI"
+    },
+    {
+      "name": "data_width_bits",
+      "type": "number",
+      "uservisible": true,
+      "usersettable": true,
+      "default": 0,
+      "min": 0
+    },
+    {
+      "name": "enabled",
+      "type": "boolean",
+      "uservisible": true,
+      "usersettable": true,
+      "default": false
+    }
+  ]
+}

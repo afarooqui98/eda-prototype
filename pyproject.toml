@@ -1,0 +1,24 @@
+[project]
+name = "eda-chassis-sandbox"
+version = "0.1.0"
+description = "Prototype EDA tool to visualize and edit chassis Designs (Sockets, Wires, JSON export)."
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2.6",
+    "PySide6>=6.6",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["eda", "eda.model", "eda.io", "eda.ui"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

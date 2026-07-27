@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "name": "design",
+  "blocks": [
+    {
+      "id": "blk-1",
+      "kind": "InitiatorSocket",
+      "x": 80.0,
+      "y": 260.0,
+      "properties": {
+        "name": "init0",
+        "protocol": "AXI",
+        "data_width_bits": 0.0,
+        "enabled": false
+      }
+    },
+    {
+      "id": "blk-2",
+      "kind": "InitiatorSocket",
+      "x": 80.0,
+      "y": 160.0,
+      "properties": {
+        "name": "init1",
+        "protocol": "AXI",
+        "data_width_bits": 0.0,
+        "enabled": false
+      }
+    },
+    {
+      "id": "blk-3",
+      "kind": "InitiatorSocket",
+      "x": 80.0,
+      "y": 60.0,
+      "properties": {
+        "name": "init2",
+        "protocol": "AXI",
+        "data_width_bits": 0.0,
+        "enabled": false
+      }
+    },
+    {
+      "id": "blk-4",
+      "kind": "TargetSocket",
+      "x": 520.0,
+      "y": 460.0,
+      "properties": {
+        "name": "tgt0",
+        "protocol": "AXI",
+        "data_width_bits": 0.0,
+        "base_address": ""
+      }
+    },
+    {
+      "id": "blk-5",
+      "kind": "TargetSocket",
+      "x": 520.0,
+      "y": 360.0,
+      "properties": {
+        "name": "tgt1",
+        "protocol": "AXI",
+        "data_width_bits": 0.0,
+        "base_address": ""
+      }
+    },
+    {
+      "id": "blk-6",
+      "kind": "TargetSocket",
+      "x": 520.0,
+      "y": 260.0,
+      "properties": {
+        "name": "tgt2",
+        "protocol": "AXI",
+        "data_width_bits": 0.0,
+        "base_address": ""
+      }
+    },
+    {
+      "id": "blk-7",
+      "kind": "TargetSocket",
+      "x": 520.0,
+      "y": 160.0,
+      "properties": {
+        "name": "tgt3",
+        "protocol": "AXI",
+        "data_width_bits": 0.0,
+        "base_address": ""
+      }
+    },
+    {
+      "id": "blk-8",
+      "kind": "TargetSocket",
+      "x": 520.0,
+      "y": 60.0,
+      "properties": {
+        "name": "tgt4",
+        "protocol": "AXI",
+        "data_width_bits": 0.0,
+        "base_address": ""
+      }
+    }
+  ],
+  "wires": [
+    {
+      "id": "wire-1",
+      "initiator": "blk-3",
+      "target": "blk-8"
+    },
+    {
+      "id": "wire-2",
+      "initiator": "blk-3",
+      "target": "blk-7"
+    },
+    {
+      "id": "wire-3",
+      "initiator": "blk-3",
+      "target": "blk-6"
+    },
+    {
+      "id": "wire-4",
+      "initiator": "blk-3",
+      "target": "blk-5"
+    },
+    {
+      "id": "wire-5",
+      "initiator": "blk-3",
+      "target": "blk-4"
+    },
+    {
+      "id": "wire-6",
+      "initiator": "blk-2",
+      "target": "blk-8"
+    },
+    {
+      "id": "wire-7",
+      "initiator": "blk-2",
+      "target": "blk-7"
+    },
+    {
+      "id": "wire-8",
+      "initiator": "blk-2",
+      "target": "blk-6"
+    },
+    {
+      "id": "wire-9",
+      "initiator": "blk-2",
+      "target": "blk-5"
+    },
+    {
+      "id": "wire-10",
+      "initiator": "blk-2",
+      "target": "blk-4"
+    },
+    {
+      "id": "wire-11",
+      "initiator": "blk-1",
+      "target": "blk-8"
+    },
+    {
+      "id": "wire-12",
+      "initiator": "blk-1",
+      "target": "blk-7"
+    },
+    {
+      "id": "wire-13",
+      "initiator": "blk-1",
+      "target": "blk-6"
+    },
+    {
+      "id": "wire-14",
+      "initiator": "blk-1",
+      "target": "blk-5"
+    },
+    {
+      "id": "wire-15",
+      "initiator": "blk-1",
+      "target": "blk-4"
+    }
+  ]
+}
